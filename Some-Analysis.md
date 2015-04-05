@@ -60,8 +60,13 @@ l: J
 
 999JJR
 
-l replay R, then if t play 3333, t lose(PG verified) \
-so t must pass, but l play 999J, and J, l win.
+l replay R, then if t play 3333, t lose(PG verified) 
+
+so t must pass, but l play 999J, and l win.
+
+33334567TTAA
+
+999JJ
 
 #### t choose pass
 t:pass
