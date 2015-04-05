@@ -31,27 +31,39 @@ tenant lose
 
 # ACE FIRST
 33334567TTAAA
+
 999JJBR
 
-## pass then t: 3-7
+## pass then t play straight 3-7
 333 TT AAA
+
 999JJ BR
 
 landlord lose, so he will not pass
 
 ## replay with B——————> reply with 3333, goto *LAST
 33334567TTAAA
+
 999JJR
 l: J
+
 t:p or with A—————>even if replay A, t lose too.
+
 l: J
+
 t: A or 3333
+
 4567TTAA
+
 999—> t lose
-so must 3333
+so must play 3333
+
 4567TTAAA
+
 999R—> t lose
 
 *LAST
+
 4567TTAAA
+
 999JJR ————> t lose
