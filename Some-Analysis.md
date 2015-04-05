@@ -41,7 +41,14 @@ tenant lose
 
 landlord lose, so he will not pass
 
-## replay with B——————> reply with 3333, goto *LAST
+## replay with B
+### t reply with 3333
+
+4567TTAAA
+
+999JJR ————> t lose
+
+### so t will not paly 3333
 33334567TTAAA
 
 999JJR
@@ -62,8 +69,4 @@ so must play 3333
 
 999R—> t lose
 
-*LAST
 
-4567TTAAA
-
-999JJR ————> t lose
