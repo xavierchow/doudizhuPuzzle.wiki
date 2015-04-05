@@ -46,9 +46,9 @@ landlord lose, so he will not pass
 
 4567TTAAA
 
-999JJR ————> t lose
+999JJR ————> because any single will be replied with R and followed with 3+1, t lose.
 
-### so t will not paly 3333
+### so t will not play 3333
 33334567TTAAA
 
 999JJR
@@ -60,7 +60,7 @@ l: J
 
 999JJR
 
-l replay R, then if t play 3333, t lose(PG verified) 
+l reply R, then if t play 3333, t lose(PG verified) 
 
 so t must pass, but l play 999J, and l win.
 
