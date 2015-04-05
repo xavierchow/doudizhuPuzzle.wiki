@@ -52,6 +52,7 @@ landlord lose, so he will not pass
 33334567TTAAA
 
 999JJR
+
 l: J
 
 t:p or with A—————>even if replay A, t lose too.
