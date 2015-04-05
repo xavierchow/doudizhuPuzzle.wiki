@@ -68,8 +68,7 @@ t: A or 3333
 
 33334567TTAA
 
-999R—> t lose ???
-so must play 3333
+999R—> both single and trip will make t lose, so must play 3333
 
 4567TTAAA
 
