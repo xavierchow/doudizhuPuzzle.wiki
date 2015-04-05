@@ -55,7 +55,12 @@ landlord lose, so he will not pass
 
 l: J
 
-t:p or with A—————>even if replay A, t lose too.
+#### t play A
+33334567TTAA
+
+999JJR
+#### t choose pass
+t:pass
 
 l: J
 
