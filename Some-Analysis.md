@@ -7,12 +7,14 @@ landlord: 9,9,9,J,J,B(blackJoker), R(redJocker)
 
 ## replay with BR
 333,TT, AAAA
+
 999,JJ
 
 landlord lose, so he will not replay BR,
 
 ##pass
 333, TT, AAAA
+
 999, JJ, BR
 
 tenant lose (without PG verified, but anything landlord can cover ->
