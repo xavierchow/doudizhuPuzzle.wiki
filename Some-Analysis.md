@@ -1,5 +1,6 @@
 #Hands as follow:
 tenant: 3,3,3,3,4,5,6,7,T(10),T(10),A,A,A,A
+
 landlord: 9,9,9,J,J,B(blackJoker), R(redJocker)
 
 # STRAIGHT FIRST
